@@ -1,3 +1,8 @@
+<h1>
+  <img src="logo/r3dbench_logo.png" alt="R3DBench logo" width="80" align="absmiddle">
+  R3DBench
+</h1>
+
 # Benchmarking Pipeline for RNA/DNA Structure Predictions
 
 This repository contains a benchmarking pipeline for comparing predicted RNA/DNA structures against native/reference structures. It is designed to help you evaluate whether predicted 3D structures reproduce the native structure and its secondary-structure/contact pattern.
