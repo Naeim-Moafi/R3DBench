@@ -1,0 +1,1123 @@
+﻿HEADER    RNA                                     25-FEB-02   1L2X              
+TITLE     ATOMIC RESOLUTION CRYSTAL STRUCTURE OF A VIRAL RNA                    
+TITLE    2 PSEUDOKNOT                                                           
+COMPND    MOL_ID: 1;                                                            
+COMPND   2 MOLECULE: RNA PSEUDOKNOT;                                            
+COMPND   3 CHAIN: A;                                                            
+COMPND   4 ENGINEERED: YES;                                                     
+COMPND   5 OTHER_DETAILS: METAL IONS IN A RNA PSEUDOKNOT                        
+SOURCE    MOL_ID: 1;                                                            
+SOURCE   2 SYNTHETIC: YES;                                                      
+SOURCE   3 OTHER_DETAILS: RNA SEQUENCE TAKEN FROM BEET WESTERN YELLOW           
+SOURCE   4 VIRUS                                                                
+KEYWDS    PSEUDOKNOT, FRAMESHIFTING, ATOMIC RESOLUTION, VIRAL RNA,              
+KEYWDS   2 METAL IONS, FLEXIBILITY                                              
+EXPDTA    X-RAY DIFFRACTION                                                     
+AUTHOR    M.EGLI,G.MINASOV,L.SU,A.RICH                                          
+REVDAT   3   24-FEB-09 1L2X    1       VERSN                                    
+REVDAT   2   01-APR-03 1L2X    1       JRNL                                     
+REVDAT   1   22-MAR-02 1L2X    0                                                
+JRNL        AUTH   M.EGLI,G.MINASOV,L.SU,A.RICH                                 
+JRNL        TITL   METAL IONS AND FLEXIBILITY IN A VIRAL RNA                    
+JRNL        TITL 2 PSEUDOKNOT AT ATOMIC RESOLUTION.                             
+JRNL        REF    PROC.NATL.ACAD.SCI.USA        V.  99  4302 2002              
+JRNL        REFN                   ISSN 0027-8424                               
+JRNL        PMID   11904368                                                     
+JRNL        DOI    10.1073/PNAS.062055599                                       
+REMARK   1                                                                      
+REMARK   2                                                                      
+REMARK   2 RESOLUTION.    1.25 ANGSTROMS.                                       
+REMARK   3                                                                      
+REMARK   3 REFINEMENT.                                                          
+REMARK   3   PROGRAM     : SHELXL-97                                            
+REMARK   3   AUTHORS     : G.M.SHELDRICK                                        
+REMARK   3                                                                      
+REMARK   3  DATA USED IN REFINEMENT.                                            
+REMARK   3   RESOLUTION RANGE HIGH (ANGSTROMS) : 1.25                           
+REMARK   3   RESOLUTION RANGE LOW  (ANGSTROMS) : 20.00                          
+REMARK   3   DATA CUTOFF            (SIGMA(F)) : 0.000                          
+REMARK   3   COMPLETENESS FOR RANGE        (%) : 99.1                           
+REMARK   3   CROSS-VALIDATION METHOD           : THROUGHOUT                     
+REMARK   3   FREE R VALUE TEST SET SELECTION   : RANDOM                         
+REMARK   3                                                                      
+REMARK   3  FIT TO DATA USED IN REFINEMENT (NO CUTOFF).                         
+REMARK   3   R VALUE   (WORKING + TEST SET, NO CUTOFF) : NULL                   
+REMARK   3   R VALUE          (WORKING SET, NO CUTOFF) : 0.142                  
+REMARK   3   FREE R VALUE                  (NO CUTOFF) : 0.207                  
+REMARK   3   FREE R VALUE TEST SET SIZE (%, NO CUTOFF) : NULL                   
+REMARK   3   FREE R VALUE TEST SET COUNT   (NO CUTOFF) : 2131                   
+REMARK   3   TOTAL NUMBER OF REFLECTIONS   (NO CUTOFF) : 21348                  
+REMARK   3                                                                      
+REMARK   3  FIT/AGREEMENT OF MODEL FOR DATA WITH F>4SIG(F).                     
+REMARK   3   R VALUE   (WORKING + TEST SET, F>4SIG(F)) : NULL                   
+REMARK   3   R VALUE          (WORKING SET, F>4SIG(F)) : NULL                   
+REMARK   3   FREE R VALUE                  (F>4SIG(F)) : NULL                   
+REMARK   3   FREE R VALUE TEST SET SIZE (%, F>4SIG(F)) : NULL                   
+REMARK   3   FREE R VALUE TEST SET COUNT   (F>4SIG(F)) : NULL                   
+REMARK   3   TOTAL NUMBER OF REFLECTIONS   (F>4SIG(F)) : NULL                   
+REMARK   3                                                                      
+REMARK   3  NUMBER OF NON-HYDROGEN ATOMS USED IN REFINEMENT.                    
+REMARK   3   PROTEIN ATOMS      : 0                                             
+REMARK   3   NUCLEIC ACID ATOMS : 709                                           
+REMARK   3   HETEROGEN ATOMS    : 10                                            
+REMARK   3   SOLVENT ATOMS      : 200                                           
+REMARK   3                                                                      
+REMARK   3  MODEL REFINEMENT.                                                   
+REMARK   3   OCCUPANCY SUM OF NON-HYDROGEN ATOMS      : NULL                    
+REMARK   3   OCCUPANCY SUM OF HYDROGEN ATOMS          : NULL                    
+REMARK   3   NUMBER OF DISCRETELY DISORDERED RESIDUES : NULL                    
+REMARK   3   NUMBER OF LEAST-SQUARES PARAMETERS       : NULL                    
+REMARK   3   NUMBER OF RESTRAINTS                     : NULL                    
+REMARK   3                                                                      
+REMARK   3  RMS DEVIATIONS FROM RESTRAINT TARGET VALUES.                        
+REMARK   3   BOND LENGTHS                         (A) : 0.005                   
+REMARK   3   ANGLE DISTANCES                      (A) : 1.300                   
+REMARK   3   SIMILAR DISTANCES (NO TARGET VALUES) (A) : NULL                    
+REMARK   3   DISTANCES FROM RESTRAINT PLANES      (A) : NULL                    
+REMARK   3   ZERO CHIRAL VOLUMES               (A**3) : NULL                    
+REMARK   3   NON-ZERO CHIRAL VOLUMES           (A**3) : NULL                    
+REMARK   3   ANTI-BUMPING DISTANCE RESTRAINTS     (A) : NULL                    
+REMARK   3   RIGID-BOND ADP COMPONENTS         (A**2) : NULL                    
+REMARK   3   SIMILAR ADP COMPONENTS            (A**2) : NULL                    
+REMARK   3   APPROXIMATELY ISOTROPIC ADPS      (A**2) : NULL                    
+REMARK   3                                                                      
+REMARK   3  BULK SOLVENT MODELING.                                              
+REMARK   3   METHOD USED: NULL                                                  
+REMARK   3                                                                      
+REMARK   3  STEREOCHEMISTRY TARGET VALUES : G. PARKINSON ET AL., ACTA           
+REMARK   3                                  CRYST. (1996) D52, 57-64            
+REMARK   3   SPECIAL CASE: NULL                                                 
+REMARK   3                                                                      
+REMARK   3  OTHER REFINEMENT REMARKS: KONNERT-HENDRICKSON CONJUGATE-            
+REMARK   3  GRADIENT ALGORITHM USED IN REFINEMENT                               
+REMARK   4                                                                      
+REMARK   4 1L2X COMPLIES WITH FORMAT V. 3.15, 01-DEC-08                         
+REMARK 100                                                                      
+REMARK 100 THIS ENTRY HAS BEEN PROCESSED BY RCSB ON 07-MAR-02.                  
+REMARK 100 THE RCSB ID CODE IS RCSB015597.                                      
+REMARK 200                                                                      
+REMARK 200 EXPERIMENTAL DETAILS                                                 
+REMARK 200  EXPERIMENT TYPE                : X-RAY DIFFRACTION                  
+REMARK 200  DATE OF DATA COLLECTION        : 12-NOV-98                          
+REMARK 200  TEMPERATURE           (KELVIN) : 100.0                              
+REMARK 200  PH                             : 7.0                                
+REMARK 200  NUMBER OF CRYSTALS USED        : 1                                  
+REMARK 200                                                                      
+REMARK 200  SYNCHROTRON              (Y/N) : Y                                  
+REMARK 200  RADIATION SOURCE               : APS                                
+REMARK 200  BEAMLINE                       : 5ID-B                              
+REMARK 200  X-RAY GENERATOR MODEL          : NULL                               
+REMARK 200  MONOCHROMATIC OR LAUE    (M/L) : M                                  
+REMARK 200  WAVELENGTH OR RANGE        (A) : 1.0000                             
+REMARK 200  MONOCHROMATOR                  : GRAPHITE                           
+REMARK 200  OPTICS                         : MIRRORS                            
+REMARK 200                                                                      
+REMARK 200  DETECTOR TYPE                  : CCD                                
+REMARK 200  DETECTOR MANUFACTURER          : MARRESEARCH                        
+REMARK 200  INTENSITY-INTEGRATION SOFTWARE : DENZO                              
+REMARK 200  DATA SCALING SOFTWARE          : SCALEPACK                          
+REMARK 200                                                                      
+REMARK 200  NUMBER OF UNIQUE REFLECTIONS   : 21462                              
+REMARK 200  RESOLUTION RANGE HIGH      (A) : 1.250                              
+REMARK 200  RESOLUTION RANGE LOW       (A) : 25.000                             
+REMARK 200  REJECTION CRITERIA  (SIGMA(I)) : -3.000                             
+REMARK 200                                                                      
+REMARK 200 OVERALL.                                                             
+REMARK 200  COMPLETENESS FOR RANGE     (%) : 99.1                               
+REMARK 200  DATA REDUNDANCY                : 6.400                              
+REMARK 200  R MERGE                    (I) : 0.07900                            
+REMARK 200  R SYM                      (I) : NULL                               
+REMARK 200  <I/SIGMA(I)> FOR THE DATA SET  : 21.4000                            
+REMARK 200                                                                      
+REMARK 200 IN THE HIGHEST RESOLUTION SHELL.                                     
+REMARK 200  HIGHEST RESOLUTION SHELL, RANGE HIGH (A) : 1.25                     
+REMARK 200  HIGHEST RESOLUTION SHELL, RANGE LOW  (A) : 1.29                     
+REMARK 200  COMPLETENESS FOR SHELL     (%) : 98.4                               
+REMARK 200  DATA REDUNDANCY IN SHELL       : 5.30                               
+REMARK 200  R MERGE FOR SHELL          (I) : 0.42800                            
+REMARK 200  R SYM FOR SHELL            (I) : NULL                               
+REMARK 200  <I/SIGMA(I)> FOR SHELL         : 4.100                              
+REMARK 200                                                                      
+REMARK 200 DIFFRACTION PROTOCOL: SINGLE WAVELENGTH                              
+REMARK 200 METHOD USED TO DETERMINE THE STRUCTURE: MOLECULAR REPLACEMENT        
+REMARK 200 SOFTWARE USED: AMORE                                                 
+REMARK 200 STARTING MODEL: PDB ENTRY 437D                                       
+REMARK 200                                                                      
+REMARK 200 REMARK: NULL                                                         
+REMARK 280                                                                      
+REMARK 280 CRYSTAL                                                              
+REMARK 280 SOLVENT CONTENT, VS   (%): 38.25                                     
+REMARK 280 MATTHEWS COEFFICIENT, VM (ANGSTROMS**3/DA): 1.99                     
+REMARK 280                                                                      
+REMARK 280 CRYSTALLIZATION CONDITIONS: POTASSIUM MOPS, SPERMIDINE,              
+REMARK 280  MAGNESIUM CHLORIDE, SEC-BUTANOL, PH 7.0, VAPOR DIFFUSION,           
+REMARK 280  SITTING DROP, TEMPERATURE 298.0K                                    
+REMARK 290                                                                      
+REMARK 290 CRYSTALLOGRAPHIC SYMMETRY                                            
+REMARK 290 SYMMETRY OPERATORS FOR SPACE GROUP: P 32 2 1                         
+REMARK 290                                                                      
+REMARK 290      SYMOP   SYMMETRY                                                
+REMARK 290     NNNMMM   OPERATOR                                                
+REMARK 290       1555   X,Y,Z                                                   
+REMARK 290       2555   -Y,X-Y,Z+2/3                                            
+REMARK 290       3555   -X+Y,-X,Z+1/3                                           
+REMARK 290       4555   Y,X,-Z                                                  
+REMARK 290       5555   X-Y,-Y,-Z+1/3                                           
+REMARK 290       6555   -X,-X+Y,-Z+2/3                                          
+REMARK 290                                                                      
+REMARK 290     WHERE NNN -> OPERATOR NUMBER                                     
+REMARK 290           MMM -> TRANSLATION VECTOR                                  
+REMARK 290                                                                      
+REMARK 290 CRYSTALLOGRAPHIC SYMMETRY TRANSFORMATIONS                            
+REMARK 290 THE FOLLOWING TRANSFORMATIONS OPERATE ON THE ATOM/ATOM               
+REMARK 290 RECORDS IN THIS ENTRY TO PRODUCE CRYSTALLOGRAPHICALLY                
+REMARK 290 RELATED MOLECULES.                                                   
+REMARK 290   SMTRY1   1  1.000000  0.000000  0.000000        0.00000            
+REMARK 290   SMTRY2   1  0.000000  1.000000  0.000000        0.00000            
+REMARK 290   SMTRY3   1  0.000000  0.000000  1.000000        0.00000            
+REMARK 290   SMTRY1   2 -0.500000 -0.866025  0.000000        0.00000            
+REMARK 290   SMTRY2   2  0.866025 -0.500000  0.000000        0.00000            
+REMARK 290   SMTRY3   2  0.000000  0.000000  1.000000       93.51867            
+REMARK 290   SMTRY1   3 -0.500000  0.866025  0.000000        0.00000            
+REMARK 290   SMTRY2   3 -0.866025 -0.500000  0.000000        0.00000            
+REMARK 290   SMTRY3   3  0.000000  0.000000  1.000000       46.75933            
+REMARK 290   SMTRY1   4 -0.500000  0.866025  0.000000        0.00000            
+REMARK 290   SMTRY2   4  0.866025  0.500000  0.000000        0.00000            
+REMARK 290   SMTRY3   4  0.000000  0.000000 -1.000000        0.00000            
+REMARK 290   SMTRY1   5  1.000000  0.000000  0.000000        0.00000            
+REMARK 290   SMTRY2   5  0.000000 -1.000000  0.000000        0.00000            
+REMARK 290   SMTRY3   5  0.000000  0.000000 -1.000000       46.75933            
+REMARK 290   SMTRY1   6 -0.500000 -0.866025  0.000000        0.00000            
+REMARK 290   SMTRY2   6 -0.866025  0.500000  0.000000        0.00000            
+REMARK 290   SMTRY3   6  0.000000  0.000000 -1.000000       93.51867            
+REMARK 290                                                                      
+REMARK 290 REMARK: NULL                                                         
+REMARK 300                                                                      
+REMARK 300 BIOMOLECULE: 1                                                       
+REMARK 300 SEE REMARK 350 FOR THE AUTHOR PROVIDED AND/OR PROGRAM                
+REMARK 300 GENERATED ASSEMBLY INFORMATION FOR THE STRUCTURE IN                  
+REMARK 300 THIS ENTRY. THE REMARK MAY ALSO PROVIDE INFORMATION ON               
+REMARK 300 BURIED SURFACE AREA.                                                 
+REMARK 350                                                                      
+REMARK 350 COORDINATES FOR A COMPLETE MULTIMER REPRESENTING THE KNOWN           
+REMARK 350 BIOLOGICALLY SIGNIFICANT OLIGOMERIZATION STATE OF THE                
+REMARK 350 MOLECULE CAN BE GENERATED BY APPLYING BIOMT TRANSFORMATIONS          
+REMARK 350 GIVEN BELOW.  BOTH NON-CRYSTALLOGRAPHIC AND                          
+REMARK 350 CRYSTALLOGRAPHIC OPERATIONS ARE GIVEN.                               
+REMARK 350                                                                      
+REMARK 350 BIOMOLECULE: 1                                                       
+REMARK 350 AUTHOR DETERMINED BIOLOGICAL UNIT: MONOMERIC                         
+REMARK 350 APPLY THE FOLLOWING TO CHAINS: A                                     
+REMARK 350   BIOMT1   1  1.000000  0.000000  0.000000        0.00000            
+REMARK 350   BIOMT2   1  0.000000  1.000000  0.000000        0.00000            
+REMARK 350   BIOMT3   1  0.000000  0.000000  1.000000        0.00000            
+REMARK 375                                                                      
+REMARK 375 SPECIAL POSITION                                                     
+REMARK 375 THE FOLLOWING ATOMS ARE FOUND TO BE WITHIN 0.15 ANGSTROMS            
+REMARK 375 OF A SYMMETRY RELATED ATOM AND ARE ASSUMED TO BE ON SPECIAL          
+REMARK 375 POSITIONS.                                                           
+REMARK 375                                                                      
+REMARK 375 ATOM RES CSSEQI                                                      
+REMARK 375      HOH A  66  LIES ON A SPECIAL POSITION.                          
+REMARK 375      HOH A 134  LIES ON A SPECIAL POSITION.                          
+REMARK 375      HOH A 173  LIES ON A SPECIAL POSITION.                          
+REMARK 500                                                                      
+REMARK 500 GEOMETRY AND STEREOCHEMISTRY                                         
+REMARK 500 SUBTOPIC: COVALENT BOND ANGLES                                       
+REMARK 500                                                                      
+REMARK 500 THE STEREOCHEMICAL PARAMETERS OF THE FOLLOWING RESIDUES              
+REMARK 500 HAVE VALUES WHICH DEVIATE FROM EXPECTED VALUES BY MORE               
+REMARK 500 THAN 6*RMSD (M=MODEL NUMBER; RES=RESIDUE NAME; C=CHAIN               
+REMARK 500 IDENTIFIER; SSEQ=SEQUENCE NUMBER; I=INSERTION CODE).                 
+REMARK 500                                                                      
+REMARK 500 STANDARD TABLE:                                                      
+REMARK 500 FORMAT: (10X,I3,1X,A3,1X,A1,I4,A1,3(1X,A4,2X),12X,F5.1)              
+REMARK 500                                                                      
+REMARK 500 EXPECTED VALUES PROTEIN: ENGH AND HUBER, 1999                        
+REMARK 500 EXPECTED VALUES NUCLEIC ACID: CLOWNEY ET AL 1996                     
+REMARK 500                                                                      
+REMARK 500  M RES CSSEQI ATM1   ATM2   ATM3                                     
+REMARK 500      G A  12   C3' -  O3' -  P   ANGL. DEV. =   9.7 DEGREES          
+REMARK 500                                                                      
+REMARK 500 REMARK: NULL                                                         
+REMARK 620                                                                      
+REMARK 620 METAL COORDINATION                                                   
+REMARK 620  (M=MODEL NUMBER; RES=RESIDUE NAME; C=CHAIN IDENTIFIER;              
+REMARK 620  SSEQ=SEQUENCE NUMBER; I=INSERTION CODE):                            
+REMARK 620                                                                      
+REMARK 620 COORDINATION ANGLES FOR:  M RES CSSEQI METAL                         
+REMARK 620                              MG A  29  MG                            
+REMARK 620 N RES CSSEQI ATOM                                                    
+REMARK 620 1 GTP A   1   O1B                                                    
+REMARK 620 2   G A   2   OP1  91.5                                              
+REMARK 620 3 HOH A  31   O    91.5  89.3                                        
+REMARK 620 4 HOH A  32   O   178.0  89.3  86.7                                  
+REMARK 620 5 HOH A  33   O    86.7 175.4  86.5  92.3                            
+REMARK 620 6 HOH A  30   O    92.3  93.3 175.4  89.5  91.1                      
+REMARK 620 N                    1     2     3     4     5                       
+REMARK 620                                                                      
+REMARK 620 COORDINATION ANGLES FOR:  M RES CSSEQI METAL                         
+REMARK 620                              MG A  59  MG                            
+REMARK 620 N RES CSSEQI ATOM                                                    
+REMARK 620 1 GTP A   1   O2B                                                    
+REMARK 620 2 GTP A   1   O3G  96.0                                              
+REMARK 620 3 HOH A  35   O    85.9  89.0                                        
+REMARK 620 4 HOH A  60   O    98.4  95.0 173.8                                  
+REMARK 620 5 GTP A   1   O6   78.7 172.2  85.0  91.5                            
+REMARK 620 6  MG A  34  MG   120.3 124.6  57.1 116.7  55.3                      
+REMARK 620 7 HOH A  36   O   152.1 111.0  87.8  86.3  73.6  37.2                
+REMARK 620 8 HOH A  35   O    87.6 111.1  22.5 152.5  63.3  40.7  76.7          
+REMARK 620 N                    1     2     3     4     5     6     7           
+REMARK 620                                                                      
+REMARK 620 COORDINATION ANGLES FOR:  M RES CSSEQI METAL                         
+REMARK 620                              MG A  34  MG                            
+REMARK 620 N RES CSSEQI ATOM                                                    
+REMARK 620 1   G A  19   OP2                                                    
+REMARK 620 2 HOH A  35   O    92.1                                              
+REMARK 620 3 HOH A  36   O    88.6  90.6                                        
+REMARK 620 4 HOH A  37   O    86.8 175.6  93.7                                  
+REMARK 620 5 HOH A  37   O    89.0  85.6 175.5  90.0                            
+REMARK 620 6 GTP A   1   O6  142.5  70.1  60.0 113.2 120.7                      
+REMARK 620 7 GTP A   1   O6  177.5  87.3  93.8  93.6  88.5  39.3                
+REMARK 620 8  MG A  59  MG    97.5  63.1  28.8 121.4 148.1  45.1  84.3          
+REMARK 620 9 HOH A  35   O    81.9  27.8  64.8 155.7 111.1  66.9  98.6  40.2    
+REMARK 620 10 HOH A  37   O   119.3 148.6  90.7  32.7  93.8  83.6  61.3         
+REMARK 620  109.6 148.2                                                         
+REMARK 620 11 GTP A   1   O6  134.5  74.3 133.6 103.4  47.5  73.6  43.1         
+REMARK 620  113.0  99.8  82.2                                                   
+REMARK 620 12 HOH A  37   O    66.9 102.5 152.3  73.1  27.6 147.5 110.9         
+REMARK 620  159.3 120.9  90.4  73.9                                             
+REMARK 620 N                    1     2     3     4     5     6     7     8     
+REMARK 620     9     10     11                                                  
+REMARK 620                                                                      
+REMARK 620 COORDINATION ANGLES FOR:  M RES CSSEQI METAL                         
+REMARK 620                              MG A  38  MG                            
+REMARK 620 N RES CSSEQI ATOM                                                    
+REMARK 620 1 HOH A  39   O                                                      
+REMARK 620 2 HOH A  40   O    88.9                                              
+REMARK 620 3 HOH A  41   O    89.7 178.5                                        
+REMARK 620 4 HOH A  42   O    96.8  91.5  88.0                                  
+REMARK 620 5 HOH A  43   O   168.7  90.6  90.9  94.5                            
+REMARK 620 6 HOH A  44   O    87.8  91.2  89.4 174.8  80.9                      
+REMARK 620 N                    1     2     3     4     5                       
+REMARK 620                                                                      
+REMARK 620 COORDINATION ANGLES FOR:  M RES CSSEQI METAL                         
+REMARK 620                              MG A  45  MG                            
+REMARK 620 N RES CSSEQI ATOM                                                    
+REMARK 620 1 HOH A  47   O                                                      
+REMARK 620 2 HOH A  49   O   145.0                                              
+REMARK 620 3 HOH A  51   O   128.9  85.5                                        
+REMARK 620 4 HOH A  47   O    40.1 174.9  89.5                                  
+REMARK 620 5 HOH A  48   O    53.2  92.3 177.8  92.7                            
+REMARK 620 6 HOH A  50   O    97.7  87.2  89.7  91.5  90.4                      
+REMARK 620 7 HOH A  46   O    88.1  87.2  87.7  94.0  91.9 174.0                
+REMARK 620 N                    1     2     3     4     5     6                 
+REMARK 620                                                                      
+REMARK 620 COORDINATION ANGLES FOR:  M RES CSSEQI METAL                         
+REMARK 620                              MG A  52  MG                            
+REMARK 620 N RES CSSEQI ATOM                                                    
+REMARK 620 1 HOH A  53   O                                                      
+REMARK 620 2 HOH A  56   O    59.9                                              
+REMARK 620 3 HOH A  56   O    83.0  23.2                                        
+REMARK 620 4 HOH A  57   O   103.6 104.4 103.2                                  
+REMARK 620 5 HOH A  58   O   107.5 167.4 169.2  77.0                            
+REMARK 620 6 HOH A  55   O   167.8 107.9  84.9  77.7  84.6                      
+REMARK 620 7 HOH A  54   O    91.1  93.0  90.0 161.2  87.5  90.4                
+REMARK 620 N                    1     2     3     4     5     6                 
+REMARK 620                                                                      
+REMARK 620 COORDINATION ANGLES FOR:  M RES CSSEQI METAL                         
+REMARK 620                              NA A  63  NA                            
+REMARK 620 N RES CSSEQI ATOM                                                    
+REMARK 620 1   C A   5   O2'                                                    
+REMARK 620 2   A A  21   OP1 131.8                                              
+REMARK 620 N                    1                                               
+REMARK 620                                                                      
+REMARK 620 COORDINATION ANGLES FOR:  M RES CSSEQI METAL                         
+REMARK 620                               K A  64   K                            
+REMARK 620 N RES CSSEQI ATOM                                                    
+REMARK 620 1   G A   2   N7                                                     
+REMARK 620 2 HOH A 102   O    63.0                                              
+REMARK 620 3   G A   2   OP2  94.8 147.9                                        
+REMARK 620 4 GTP A   1   O2'  80.3  69.0  85.3                                  
+REMARK 620 5 GTP A   1   O3'  74.5 105.6  43.3  45.0                            
+REMARK 620 6 HOH A  56   O    87.7 114.7  85.2 164.0 121.5                      
+REMARK 620 7 HOH A 102   O   125.8 114.6  97.1 153.2 139.7  41.4                
+REMARK 620 8 HOH A 162   O   149.9 146.9  59.6 110.5  93.1  75.4  51.0          
+REMARK 620 9 HOH A  66   O    74.3  61.9 137.7 130.6 148.6  54.2  61.8 112.7    
+REMARK 620 N                    1     2     3     4     5     6     7     8     
+REMARK 620                                                                      
+REMARK 620 COORDINATION ANGLES FOR:  M RES CSSEQI METAL                         
+REMARK 620                              NA A  62  NA                            
+REMARK 620 N RES CSSEQI ATOM                                                    
+REMARK 620 1   C A   3   O2'                                                    
+REMARK 620 2   C A   3   O2   86.3                                              
+REMARK 620 3 HOH A 101   O   109.6 123.4                                        
+REMARK 620 N                    1     2                                         
+REMARK 620                                                                      
+REMARK 620 COORDINATION ANGLES FOR:  M RES CSSEQI METAL                         
+REMARK 620                              NA A  61  NA                            
+REMARK 620 N RES CSSEQI ATOM                                                    
+REMARK 620 1   G A  16   O2'                                                    
+REMARK 620 2   G A  16   N3   93.8                                              
+REMARK 620 3   A A  21   OP2 172.2  91.8                                        
+REMARK 620 4 HOH A  92   O    68.7  98.2 115.8                                  
+REMARK 620 N                    1     2     3                                   
+REMARK 800                                                                      
+REMARK 800 SITE                                                                 
+REMARK 800 SITE_IDENTIFIER: AC1                                                 
+REMARK 800 EVIDENCE_CODE: SOFTWARE                                              
+REMARK 800 SITE_DESCRIPTION: BINDING SITE FOR RESIDUE MG A 29                   
+REMARK 800 SITE_IDENTIFIER: AC2                                                 
+REMARK 800 EVIDENCE_CODE: SOFTWARE                                              
+REMARK 800 SITE_DESCRIPTION: BINDING SITE FOR RESIDUE MG A 34                   
+REMARK 800 SITE_IDENTIFIER: AC3                                                 
+REMARK 800 EVIDENCE_CODE: SOFTWARE                                              
+REMARK 800 SITE_DESCRIPTION: BINDING SITE FOR RESIDUE MG A 38                   
+REMARK 800 SITE_IDENTIFIER: AC4                                                 
+REMARK 800 EVIDENCE_CODE: SOFTWARE                                              
+REMARK 800 SITE_DESCRIPTION: BINDING SITE FOR RESIDUE MG A 45                   
+REMARK 800 SITE_IDENTIFIER: AC5                                                 
+REMARK 800 EVIDENCE_CODE: SOFTWARE                                              
+REMARK 800 SITE_DESCRIPTION: BINDING SITE FOR RESIDUE MG A 52                   
+REMARK 800 SITE_IDENTIFIER: AC6                                                 
+REMARK 800 EVIDENCE_CODE: SOFTWARE                                              
+REMARK 800 SITE_DESCRIPTION: BINDING SITE FOR RESIDUE MG A 59                   
+REMARK 800 SITE_IDENTIFIER: AC7                                                 
+REMARK 800 EVIDENCE_CODE: SOFTWARE                                              
+REMARK 800 SITE_DESCRIPTION: BINDING SITE FOR RESIDUE NA A 61                   
+REMARK 800 SITE_IDENTIFIER: AC8                                                 
+REMARK 800 EVIDENCE_CODE: SOFTWARE                                              
+REMARK 800 SITE_DESCRIPTION: BINDING SITE FOR RESIDUE NA A 62                   
+REMARK 800 SITE_IDENTIFIER: AC9                                                 
+REMARK 800 EVIDENCE_CODE: SOFTWARE                                              
+REMARK 800 SITE_DESCRIPTION: BINDING SITE FOR RESIDUE NA A 63                   
+REMARK 800 SITE_IDENTIFIER: BC1                                                 
+REMARK 800 EVIDENCE_CODE: SOFTWARE                                              
+REMARK 800 SITE_DESCRIPTION: BINDING SITE FOR RESIDUE K A 64                    
+REMARK 900                                                                      
+REMARK 900 RELATED ENTRIES                                                      
+REMARK 900 RELATED ID: 437D   RELATED DB: PDB                                   
+REMARK 900 437D IS THE SAME RNA PSEUDOKNOT STRUCTURE AT 1.6 ANGSTROM            
+REMARK 900 RESOLUTION                                                           
+REMARK 900 RELATED ID: 1L3D   RELATED DB: PDB                                   
+REMARK 900 LOW RESOLUTION CRYSTAL STRUCTURE OF A VIRAL RNA PSEUDOKNOT           
+DBREF  1L2X A    1    28  PDB    1L2X     1L2X             1     28             
+SEQRES   1 A   28  GTP   G   C   G   C   G   G     C A   C   C   G   U          
+SEQRES   2 A   28    C   C   G   C   G     G   A A     C   A A   A   C          
+SEQRES   3 A   28    G   G                                                      
+MODRES 1L2X GTP A    1    G  GUANOSINE-5'-TRIPHOSPHATE                          
+HET    GTP  A   1      52                                                       
+HET     MG  A  29       1                                                       
+HET     MG  A  34       1                                                       
+HET     MG  A  38       1                                                       
+HET     MG  A  45       1                                                       
+HET     MG  A  52       1                                                       
+HET     MG  A  59       1                                                       
+HET     NA  A  61       1                                                       
+HET     NA  A  62       1                                                       
+HET     NA  A  63       1                                                       
+HET      K  A  64       1                                                       
+HETNAM     GTP GUANOSINE-5'-TRIPHOSPHATE                                        
+HETNAM      MG MAGNESIUM ION                                                    
+HETNAM      NA SODIUM ION                                                       
+HETNAM       K POTASSIUM ION                                                    
+FORMUL   1  GTP    C10 H16 N5 O14 P3                                            
+FORMUL   2   MG    6(MG 2+)                                                     
+FORMUL   8   NA    3(NA 1+)                                                     
+FORMUL  11    K    K 1+                                                         
+FORMUL  12  HOH   *180(H2 O)                                                    
+LINK         O1B GTP A   1                MG    MG A  29     1555   1555  2.00  
+LINK         O2B GTP A   1                MG    MG A  59     1555   1555  1.75  
+LINK         O3'AGTP A   1                 P     G A   2     1555   1555  1.61  
+LINK         O3'BGTP A   1                 P     G A   2     1555   1555  1.60  
+LINK        MG    MG A  29                 OP1   G A   2     1555   1555  1.96  
+LINK        MG    MG A  29                 O   HOH A  31     1555   1555  2.14  
+LINK        MG    MG A  29                 O   HOH A  32     1555   1555  2.13  
+LINK        MG    MG A  29                 O   HOH A  33     1555   1555  2.12  
+LINK        MG    MG A  29                 O   HOH A  30     1555   1555  2.11  
+LINK        MG    MG A  34                 OP2   G A  19     1555   1555  2.06  
+LINK        MG    MG A  34                 O  AHOH A  35     1555   1555  2.07  
+LINK        MG    MG A  34                 O   HOH A  36     1555   1555  2.04  
+LINK        MG    MG A  34                 O  AHOH A  37     1555   1555  2.06  
+LINK        MG    MG A  34                 O  BHOH A  37     1555   1555  2.13  
+LINK        MG    MG A  38                 O   HOH A  39     1555   1555  2.05  
+LINK        MG    MG A  38                 O   HOH A  40     1555   1555  2.16  
+LINK        MG    MG A  38                 O   HOH A  41     1555   1555  2.15  
+LINK        MG    MG A  38                 O   HOH A  42     1555   1555  2.07  
+LINK        MG    MG A  38                 O   HOH A  43     1555   1555  2.07  
+LINK        MG    MG A  38                 O   HOH A  44     1555   1555  2.13  
+LINK        MG    MG A  45                 O  AHOH A  47     1555   1555  1.95  
+LINK        MG    MG A  45                 O   HOH A  49     1555   1555  2.10  
+LINK        MG    MG A  45                 O   HOH A  51     1555   1555  2.10  
+LINK        MG    MG A  45                 O  BHOH A  47     1555   1555  2.08  
+LINK        MG    MG A  45                 O  BHOH A  48     1555   1555  2.10  
+LINK        MG    MG A  45                 O   HOH A  50     1555   1555  2.11  
+LINK        MG    MG A  45                 O   HOH A  46     1555   1555  2.07  
+LINK        MG    MG A  52                 O   HOH A  53     1555   1555  2.10  
+LINK        MG    MG A  52                 O  AHOH A  56     1555   1555  2.89  
+LINK        MG    MG A  52                 O  BHOH A  56     1555   1555  1.98  
+LINK        MG    MG A  52                 O   HOH A  57     1555   1555  2.19  
+LINK        MG    MG A  52                 O   HOH A  58     1555   1555  2.07  
+LINK        MG    MG A  52                 O   HOH A  55     1555   1555  2.25  
+LINK        MG    MG A  52                 O   HOH A  54     1555   1555  2.21  
+LINK        MG    MG A  59                 O3G GTP A   1     1555   1555  2.29  
+LINK        MG    MG A  59                 O  BHOH A  35     1555   1555  2.01  
+LINK        MG    MG A  59                 O   HOH A  60     1555   1555  1.95  
+LINK        NA    NA A  63                 O2'   C A   5     1555   1555  2.59  
+LINK         K  A  K A  64                 N7    G A   2     1555   1555  3.09  
+LINK         K  A  K A  64                 O   HOH A 102     1555   1555  3.09  
+LINK         K  A  K A  64                 OP2   G A   2     1555   1555  2.71  
+LINK         K  A  K A  64                 O2'AGTP A   1     1555   1555  2.50  
+LINK         K  A  K A  64                 O3'AGTP A   1     1555   1555  3.69  
+LINK         K  A  K A  64                 O  AHOH A  56     1555   1555  3.68  
+LINK        MG    MG A  34                 O6 AGTP A   1     1555   1455  2.58  
+LINK        MG    MG A  34                 O6 BGTP A   1     1555   1455  2.09  
+LINK        MG    MG A  34                MG    MG A  59     1555   5575  3.08  
+LINK        MG    MG A  34                 O  BHOH A  35     1555   5575  2.61  
+LINK        MG    MG A  34                 O  BHOH A  37     1555   5675  1.73  
+LINK        MG    MG A  34                 O6 BGTP A   1     1555   5575  2.63  
+LINK        MG    MG A  34                 O  AHOH A  37     1555   5675  2.39  
+LINK        MG    MG A  59                 O6 AGTP A   1     1555   5675  2.22  
+LINK        MG    MG A  59                MG    MG A  34     1555   5775  3.08  
+LINK        MG    MG A  59                 O   HOH A  36     1555   5775  1.63  
+LINK        MG    MG A  59                 O  AHOH A  35     1555   5775  2.83  
+LINK         K  A  K A  64                 O   HOH A 102     1555   5675  3.09  
+LINK         K  A  K A  64                 O   HOH A 162     1555   5675  3.48  
+LINK         O2'   C A   3                NA    NA A  62     1555   1555  2.71  
+LINK         O2    C A   3                NA    NA A  62     1555   1555  2.74  
+LINK         O2'   G A  16                NA    NA A  61     1555   1555  2.88  
+LINK         N3    G A  16                NA    NA A  61     1555   1555  2.84  
+LINK         OP1   A A  21                NA    NA A  63     1555   1555  2.65  
+LINK         OP2   A A  21                NA    NA A  61     1555   1555  2.69  
+LINK        NA    NA A  61                 O   HOH A  92     1555   1555  2.67  
+LINK        NA    NA A  62                 O   HOH A 101     1555   1555  2.77  
+LINK         K  A  K A  64                 O   HOH A  66     1555   1555  2.80  
+SITE     1 AC1  6 GTP A   1    G A   2  HOH A  30  HOH A  31                    
+SITE     2 AC1  6 HOH A  32  HOH A  33                                          
+SITE     1 AC2  6 GTP A   1    G A  19  HOH A  35  HOH A  36                    
+SITE     2 AC2  6 HOH A  37   MG A  59                                          
+SITE     1 AC3  6 HOH A  39  HOH A  40  HOH A  41  HOH A  42                    
+SITE     2 AC3  6 HOH A  43  HOH A  44                                          
+SITE     1 AC4  6 HOH A  46  HOH A  47  HOH A  48  HOH A  49                    
+SITE     2 AC4  6 HOH A  50  HOH A  51                                          
+SITE     1 AC5  6 HOH A  53  HOH A  54  HOH A  55  HOH A  56                    
+SITE     2 AC5  6 HOH A  57  HOH A  58                                          
+SITE     1 AC6  6 GTP A   1    G A  19   MG A  34  HOH A  35                    
+SITE     2 AC6  6 HOH A  36  HOH A  60                                          
+SITE     1 AC7  3   G A  16    A A  21  HOH A  92                               
+SITE     1 AC8  4   C A   3    G A   4    G A  18  HOH A 101                    
+SITE     1 AC9  4   C A   5    G A   6    A A  21  HOH A  79                    
+SITE     1 BC1  4 GTP A   1    G A   2  HOH A  66  HOH A 102                    
+CRYST1   30.160   30.160  140.278  90.00  90.00 120.00 P 32 2 1      6          
+ORIGX1      1.000000  0.000000  0.000000        0.00000                         
+ORIGX2      0.000000  1.000000  0.000000        0.00000                         
+ORIGX3      0.000000  0.000000  1.000000        0.00000                         
+SCALE1      0.033156  0.019143  0.000000        0.00000                         
+SCALE2      0.000000  0.038286  0.000000        0.00000                         
+SCALE3      0.000000  0.000000  0.007129        0.00000                         
+ATOM      1  P     G A   1      21.357  32.886  24.136  1.00 28.14
+ATOM      2  OP1   G A   1      22.257  33.379  23.051  1.00 29.88
+ATOM      3  OP2   G A   1      20.694  33.906  24.985  1.00 28.72
+ATOM      4  O5'   G A   1      20.284  31.879  23.543  0.50 23.11
+ATOM      5  C5'   G A   1      19.131  32.316  22.825  0.50 21.95
+ATOM      6  C4'   G A   1      18.305  31.114  22.431  0.50 18.93
+ATOM      7  O4'   G A   1      19.032  30.287  21.495  0.50 16.95
+ATOM      8  C3'   G A   1      17.949  30.186  23.587  0.50 16.54
+ATOM      9  O3'   G A   1      16.747  30.614  24.223  0.50 17.14
+ATOM     10  C2'   G A   1      17.816  28.834  22.929  0.50 16.16
+ATOM     11  O2'   G A   1      16.465  28.675  22.491  0.50 17.33
+ATOM     12  C1'   G A   1      18.666  28.915  21.677  0.50 16.51
+ATOM     13  N9    G A   1      19.931  28.176  21.706  0.50 16.18
+ATOM     14  C8    G A   1      21.156  28.696  22.055  0.50 14.29
+ATOM     15  N7    G A   1      22.126  27.830  21.990  0.50 13.32
+ATOM     16  C5    G A   1      21.513  26.659  21.566  0.50 12.49
+ATOM     17  C6    G A   1      22.065  25.382  21.305  0.50 11.46
+ATOM     18  O6    G A   1      23.234  24.994  21.408  0.50 13.95
+ATOM     19  N1    G A   1      21.092  24.477  20.891  0.50 14.16
+ATOM     20  C2    G A   1      19.759  24.784  20.739  0.50 12.48
+ATOM     21  N2    G A   1      18.987  23.770  20.325  0.50 16.61
+ATOM     22  N3    G A   1      19.232  25.972  20.970  0.50 16.26
+ATOM     23  C4    G A   1      20.162  26.863  21.385  0.50 14.30
+ATOM     24  P     G A   2      16.459  30.360  25.783  1.00 19.86
+ATOM     25  OP1   G A   2      17.652  30.718  26.588  1.00 22.51
+ATOM     26  OP2   G A   2      15.864  28.999  25.963  1.00 22.91
+ATOM     27  O5'   G A   2      15.281  31.409  26.104  1.00 18.04
+ATOM     28  C5'   G A   2      15.535  32.802  25.941  1.00 17.31
+ATOM     29  C4'   G A   2      14.300  33.500  25.440  1.00 21.12
+ATOM     30  O4'   G A   2      14.079  33.280  24.024  1.00 18.87
+ATOM     31  C3'   G A   2      13.007  33.015  26.101  1.00 16.67
+ATOM     32  O3'   G A   2      12.854  33.594  27.383  1.00 17.98
+ATOM     33  C2'   G A   2      11.969  33.465  25.109  1.00 18.14
+ATOM     34  O2'   G A   2      11.755  34.864  25.159  1.00 19.76
+ATOM     35  C1'   G A   2      12.678  33.097  23.817  1.00 17.03
+ATOM     36  N9    G A   2      12.482  31.704  23.420  1.00 16.68
+ATOM     37  C8    G A   2      13.455  30.759  23.238  1.00 18.53
+ATOM     38  N7    G A   2      12.974  29.609  22.866  1.00 16.04
+ATOM     39  C5    G A   2      11.605  29.805  22.781  1.00 13.96
+ATOM     40  C6    G A   2      10.576  28.900  22.424  1.00 13.16
+ATOM     41  O6    G A   2      10.675  27.715  22.101  1.00 15.45
+ATOM     42  N1    G A   2       9.326  29.502  22.467  1.00 12.28
+ATOM     43  C2    G A   2       9.121  30.813  22.819  1.00 12.40
+ATOM     44  N2    G A   2       7.852  31.218  22.798  1.00 13.23
+ATOM     45  N3    G A   2      10.072  31.666  23.147  1.00 13.39
+ATOM     46  C4    G A   2      11.291  31.098  23.116  1.00 14.42
+ATOM     47  P     C A   3      12.130  32.791  28.562  1.00 18.18
+ATOM     48  OP1   C A   3      12.229  33.615  29.803  1.00 19.12
+ATOM     49  OP2   C A   3      12.612  31.381  28.622  1.00 17.61
+ATOM     50  O5'   C A   3      10.594  32.744  28.144  1.00 15.89
+ATOM     51  C5'   C A   3       9.871  33.961  27.970  1.00 16.76
+ATOM     52  C4'   C A   3       8.460  33.616  27.567  1.00 15.56
+ATOM     53  O4'   C A   3       8.414  32.956  26.271  1.00 14.42
+ATOM     54  C3'   C A   3       7.746  32.624  28.478  1.00 13.59
+ATOM     55  O3'   C A   3       7.263  33.233  29.668  1.00 16.87
+ATOM     56  C2'   C A   3       6.623  32.140  27.589  1.00 13.14
+ATOM     57  O2'   C A   3       5.618  33.109  27.512  1.00 15.41
+ATOM     58  C1'   C A   3       7.345  32.016  26.259  1.00 13.45
+ATOM     59  N1    C A   3       7.920  30.679  26.034  1.00 12.76
+ATOM     60  C2    C A   3       7.035  29.648  25.695  1.00 12.93
+ATOM     61  O2    C A   3       5.828  29.920  25.593  1.00 13.53
+ATOM     62  N3    C A   3       7.527  28.410  25.463  1.00 11.70
+ATOM     63  C4    C A   3       8.825  28.160  25.594  1.00 11.94
+ATOM     64  N4    C A   3       9.262  26.918  25.375  1.00 12.90
+ATOM     65  C5    C A   3       9.752  29.181  25.966  1.00 12.25
+ATOM     66  C6    C A   3       9.253  30.410  26.157  1.00 13.90
+ATOM     67  P     G A   4       7.245  32.340  31.023  1.00 19.28
+ATOM     68  OP1   G A   4       6.785  33.189  32.139  1.00 23.13
+ATOM     69  OP2   G A   4       8.495  31.540  31.125  1.00 20.94
+ATOM     70  O5'   G A   4       6.055  31.306  30.706  1.00 19.01
+ATOM     71  C5'   G A   4       4.765  31.839  30.360  1.00 17.89
+ATOM     72  C4'   G A   4       3.843  30.725  29.954  1.00 16.33
+ATOM     73  O4'   G A   4       4.342  30.114  28.739  1.00 14.86
+ATOM     74  C3'   G A   4       3.721  29.538  30.905  1.00 16.96
+ATOM     75  O3'   G A   4       2.857  29.844  31.981  1.00 17.71
+ATOM     76  C2'   G A   4       3.182  28.469  29.975  1.00 14.82
+ATOM     77  O2'   G A   4       1.855  28.776  29.566  1.00 17.01
+ATOM     78  C1'   G A   4       4.046  28.724  28.751  1.00 13.65
+ATOM     79  N9    G A   4       5.311  27.997  28.753  1.00 12.56
+ATOM     80  C8    G A   4       6.582  28.469  28.928  1.00 14.02
+ATOM     81  N7    G A   4       7.474  27.519  28.848  1.00 14.11
+ATOM     82  C5    G A   4       6.759  26.355  28.606  1.00 11.17
+ATOM     83  C6    G A   4       7.178  25.011  28.429  1.00 12.31
+ATOM     84  O6    G A   4       8.323  24.523  28.449  1.00 14.15
+ATOM     85  N1    G A   4       6.098  24.164  28.208  1.00 12.18
+ATOM     86  C2    G A   4       4.782  24.553  28.171  1.00 12.58
+ATOM     87  N2    G A   4       3.878  23.584  27.946  1.00 13.26
+ATOM     88  N3    G A   4       4.371  25.801  28.324  1.00 12.29
+ATOM     89  C4    G A   4       5.408  26.639  28.536  1.00 11.65
+ATOM     90  P     C A   5       3.093  29.154  33.412  1.00 20.00
+ATOM     91  OP1   C A   5       2.232  29.885  34.383  1.00 24.55
+ATOM     92  OP2   C A   5       4.545  29.010  33.713  1.00 23.57
+ATOM     93  O5'   C A   5       2.511  27.690  33.204  1.00 18.15
+ATOM     94  C5'   C A   5       1.128  27.540  32.869  1.00 19.75
+ATOM     95  C4'   C A   5       0.860  26.095  32.557  1.00 17.75
+ATOM     96  O4'   C A   5       1.611  25.650  31.399  1.00 16.39
+ATOM     97  C3'   C A   5       1.285  25.092  33.636  1.00 17.96
+ATOM     98  O3'   C A   5       0.409  25.115  34.749  1.00 19.14
+ATOM     99  C2'   C A   5       1.248  23.804  32.835  1.00 16.44
+ATOM    100  O2'   C A   5      -0.109  23.478  32.548  1.00 20.19
+ATOM    101  C1'   C A   5       1.911  24.269  31.548  1.00 15.13
+ATOM    102  N1    C A   5       3.376  24.140  31.561  1.00 14.19
+ATOM    103  C2    C A   5       3.932  22.883  31.322  1.00 14.31
+ATOM    104  O2    C A   5       3.163  21.949  31.076  1.00 13.70
+ATOM    105  N3    C A   5       5.274  22.738  31.307  1.00 13.34
+ATOM    106  C4    C A   5       6.056  23.787  31.562  1.00 13.74
+ATOM    107  N4    C A   5       7.375  23.614  31.557  1.00 13.60
+ATOM    108  C5    C A   5       5.500  25.064  31.819  1.00 13.93
+ATOM    109  C6    C A   5       4.182  25.213  31.816  1.00 14.41
+ATOM    110  P     G A   6       0.999  24.797  36.211  1.00 20.64
+ATOM    111  OP1   G A   6      -0.090  25.148  37.167  1.00 22.70
+ATOM    112  OP2   G A   6       2.321  25.440  36.390  1.00 21.67
+ATOM    113  O5'   G A   6       1.221  23.224  36.230  1.00 18.26
+ATOM    114  C5'   G A   6       0.106  22.341  36.039  1.00 16.89
+ATOM    115  C4'   G A   6       0.604  20.956  35.742  1.00 16.28
+ATOM    116  O4'   G A   6       1.435  20.949  34.554  1.00 17.51
+ATOM    117  C3'   G A   6       1.521  20.345  36.794  1.00 17.59
+ATOM    118  O3'   G A   6       0.827  19.844  37.914  1.00 18.30
+ATOM    119  C2'   G A   6       2.178  19.225  36.015  1.00 15.71
+ATOM    120  O2'   G A   6       1.236  18.187  35.795  1.00 18.25
+ATOM    121  C1'   G A   6       2.429  19.930  34.702  1.00 14.82
+ATOM    122  N9    G A   6       3.726  20.591  34.626  1.00 15.49
+ATOM    123  C8    G A   6       4.019  21.926  34.686  1.00 15.03
+ATOM    124  N7    G A   6       5.296  22.162  34.583  1.00 14.87
+ATOM    125  C5    G A   6       5.880  20.917  34.426  1.00 14.32
+ATOM    126  C6    G A   6       7.230  20.520  34.259  1.00 14.68
+ATOM    127  O6    G A   6       8.211  21.270  34.210  1.00 14.78
+ATOM    128  N1    G A   6       7.383  19.141  34.132  1.00 14.60
+ATOM    129  C2    G A   6       6.338  18.244  34.189  1.00 13.55
+ATOM    130  N2    G A   6       6.663  16.947  34.060  1.00 15.52
+ATOM    131  N3    G A   6       5.073  18.592  34.339  1.00 14.46
+ATOM    132  C4    G A   6       4.923  19.930  34.452  1.00 12.70
+ATOM    133  P     G A   7       1.590  19.628  39.306  1.00 20.29
+ATOM    134  OP1   G A   7       0.595  19.133  40.297  1.00 23.90
+ATOM    135  OP2   G A   7       2.425  20.820  39.632  1.00 20.45
+ATOM    136  O5'   G A   7       2.618  18.451  39.004  1.00 19.58
+ATOM    137  C5'   G A   7       2.178  17.118  38.739  1.00 21.35
+ATOM    138  C4'   G A   7       3.402  16.253  38.605  1.00 20.00
+ATOM    139  O4'   G A   7       4.228  16.651  37.493  1.00 21.33
+ATOM    140  C3'   G A   7       4.364  16.344  39.782  1.00 20.69
+ATOM    141  O3'   G A   7       3.851  15.592  40.867  1.00 24.53
+ATOM    142  C2'   G A   7       5.636  15.800  39.175  1.00 19.91
+ATOM    143  O2'   G A   7       5.553  14.393  39.025  1.00 22.85
+ATOM    144  C1'   G A   7       5.607  16.446  37.796  1.00 20.06
+ATOM    145  N9    G A   7       6.284  17.739  37.713  1.00 19.15
+ATOM    146  C8    G A   7       5.747  18.992  37.875  1.00 20.11
+ATOM    147  N7    G A   7       6.622  19.954  37.736  1.00 21.88
+ATOM    148  C5    G A   7       7.817  19.300  37.468  1.00 17.64
+ATOM    149  C6    G A   7       9.114  19.801  37.214  1.00 17.27
+ATOM    150  O6    G A   7       9.516  20.970  37.184  1.00 17.40
+ATOM    151  N1    G A   7      10.020  18.769  36.986  1.00 15.83
+ATOM    152  C2    G A   7       9.731  17.433  36.997  1.00 15.47
+ATOM    153  N2    G A   7      10.756  16.604  36.750  1.00 17.16
+ATOM    154  N3    G A   7       8.520  16.949  37.217  1.00 17.80
+ATOM    155  C4    G A   7       7.621  17.932  37.448  1.00 18.11
+ATOM    156  P     C A   8       4.288  16.027  42.359  1.00 23.37
+ATOM    157  OP1   C A   8       3.729  15.039  43.326  1.00 31.11
+ATOM    158  OP2   C A   8       4.060  17.472  42.586  1.00 25.08
+ATOM    159  O5'   C A   8       5.843  15.746  42.251  1.00 22.44
+ATOM    160  C5'   C A   8       6.865  16.481  42.914  1.00 20.84
+ATOM    161  C4'   C A   8       8.156  15.801  42.539  1.00 18.96
+ATOM    162  O4'   C A   8       8.481  16.058  41.145  1.00 17.19
+ATOM    163  C3'   C A   8       9.409  16.273  43.267  1.00 16.75
+ATOM    164  O3'   C A   8       9.428  15.792  44.602  1.00 18.58
+ATOM    165  C2'   C A   8      10.466  15.699  42.343  1.00 17.21
+ATOM    166  O2'   C A   8      10.556  14.324  42.560  1.00 20.57
+ATOM    167  C1'   C A   8       9.869  16.003  40.957  1.00 16.95
+ATOM    168  N1    C A   8      10.409  17.283  40.491  1.00 14.30
+ATOM    169  C2    C A   8      11.747  17.290  40.091  1.00 15.33
+ATOM    170  O2    C A   8      12.351  16.209  40.107  1.00 16.90
+ATOM    171  N3    C A   8      12.327  18.455  39.740  1.00 15.02
+ATOM    172  C4    C A   8      11.631  19.593  39.814  1.00 15.27
+ATOM    173  N4    C A   8      12.244  20.709  39.413  1.00 14.57
+ATOM    174  C5    C A   8      10.263  19.617  40.206  1.00 15.37
+ATOM    175  C6    C A   8       9.707  18.447  40.558  1.00 16.53
+ATOM    176  P     A A   9      10.167  16.644  45.749  1.00 19.57
+ATOM    177  OP1   A A   9      11.520  17.057  45.245  1.00 17.30
+ATOM    178  OP2   A A   9      10.117  15.845  46.995  1.00 22.63
+ATOM    179  O5'   A A   9       9.324  17.967  45.939  1.00 20.49
+ATOM    180  C5'   A A   9       7.941  17.951  46.267  1.00 22.79
+ATOM    181  C4'   A A   9       7.638  18.965  47.335  1.00 21.58
+ATOM    182  O4'   A A   9       8.379  18.629  48.546  1.00 21.85
+ATOM    183  C3'   A A   9       8.040  20.408  47.070  1.00 21.01
+ATOM    184  O3'   A A   9       7.066  21.089  46.303  1.00 21.26
+ATOM    185  C2'   A A   9       8.157  20.989  48.464  1.00 21.44
+ATOM    186  O2'   A A   9       6.895  21.248  49.031  1.00 25.30
+ATOM    187  C1'   A A   9       8.749  19.820  49.233  1.00 21.20
+ATOM    188  N9    A A   9      10.208  19.833  49.304  1.00 19.19
+ATOM    189  C8    A A   9      11.088  18.870  48.893  1.00 17.08
+ATOM    190  N7    A A   9      12.345  19.185  49.103  1.00 17.89
+ATOM    191  C5    A A   9      12.287  20.427  49.721  1.00 16.94
+ATOM    192  C6    A A   9      13.273  21.293  50.218  1.00 15.28
+ATOM    193  N6    A A   9      14.587  21.063  50.177  1.00 16.10
+ATOM    194  N1    A A   9      12.868  22.456  50.778  1.00 17.12
+ATOM    195  C2    A A   9      11.556  22.714  50.830  1.00 22.00
+ATOM    196  N3    A A   9      10.531  21.984  50.394  1.00 21.29
+ATOM    197  C4    A A   9      10.969  20.836  49.854  1.00 18.23
+ATOM    198  P     C A  10       7.477  21.781  44.909  1.00 20.68
+ATOM    199  OP1   C A  10       6.310  22.598  44.491  1.00 22.45
+ATOM    200  OP2   C A  10       8.030  20.748  43.984  1.00 21.84
+ATOM    201  O5'   C A  10       8.727  22.696  45.306  1.00 19.01
+ATOM    202  C5'   C A  10       8.564  23.952  45.955  1.00 22.69
+ATOM    203  C4'   C A  10       9.906  24.615  46.115  1.00 20.21
+ATOM    204  O4'   C A  10      10.712  23.937  47.113  1.00 18.76
+ATOM    205  C3'   C A  10      10.788  24.595  44.872  1.00 19.54
+ATOM    206  O3'   C A  10      10.398  25.589  43.943  1.00 18.45
+ATOM    207  C2'   C A  10      12.153  24.835  45.477  1.00 17.69
+ATOM    208  O2'   C A  10      12.270  26.172  45.881  1.00 21.01
+ATOM    209  C1'   C A  10      12.081  23.950  46.711  1.00 18.29
+ATOM    210  N1    C A  10      12.501  22.559  46.486  1.00 16.70
+ATOM    211  C2    C A  10      13.865  22.250  46.446  1.00 15.93
+ATOM    212  O2    C A  10      14.684  23.171  46.569  1.00 17.28
+ATOM    213  N3    C A  10      14.250  20.972  46.238  1.00 15.26
+ATOM    214  C4    C A  10      13.358  19.998  46.091  1.00 16.22
+ATOM    215  N4    C A  10      13.801  18.756  45.892  1.00 17.10
+ATOM    216  C5    C A  10      11.964  20.284  46.126  1.00 17.15
+ATOM    217  C6    C A  10      11.592  21.549  46.329  1.00 16.21
+ATOM    218  P     C A  11      10.556  25.354  42.362  1.00 18.14
+ATOM    219  OP1   C A  11       9.856  26.451  41.640  1.00 21.50
+ATOM    220  OP2   C A  11      10.236  23.942  42.008  1.00 17.88
+ATOM    221  O5'   C A  11      12.124  25.487  42.114  1.00 18.52
+ATOM    222  C5'   C A  11      12.803  26.715  42.385  1.00 19.25
+ATOM    223  C4'   C A  11      14.276  26.507  42.157  1.00 17.91
+ATOM    224  O4'   C A  11      14.804  25.552  43.114  1.00 16.40
+ATOM    225  C3'   C A  11      14.671  25.909  40.811  1.00 17.44
+ATOM    226  O3'   C A  11      14.643  26.889  39.795  1.00 19.78
+ATOM    227  C2'   C A  11      16.062  25.391  41.090  1.00 16.49
+ATOM    228  O2'   C A  11      16.952  26.495  41.249  1.00 19.31
+ATOM    229  C1'   C A  11      15.836  24.803  42.475  1.00 16.50
+ATOM    230  N1    C A  11      15.420  23.388  42.447  1.00 15.03
+ATOM    231  C2    C A  11      16.434  22.465  42.162  1.00 14.61
+ATOM    232  O2    C A  11      17.576  22.907  41.925  1.00 16.30
+ATOM    233  N3    C A  11      16.115  21.158  42.179  1.00 15.14
+ATOM    234  C4    C A  11      14.862  20.766  42.429  1.00 15.31
+ATOM    235  N4    C A  11      14.601  19.459  42.400  1.00 15.98
+ATOM    236  C5    C A  11      13.818  21.691  42.729  1.00 15.87
+ATOM    237  C6    C A  11      14.150  22.986  42.712  1.00 15.53
+ATOM    238  P     G A  12      14.248  26.412  38.309  1.00 20.21
+ATOM    239  OP1   G A  12      14.243  27.623  37.438  1.00 28.03
+ATOM    240  OP2   G A  12      13.045  25.537  38.327  1.00 20.52
+ATOM    241  O5'   G A  12      15.470  25.486  37.865  1.00 19.41
+ATOM    242  C5'   G A  12      16.767  26.089  37.747  1.00 22.41
+ATOM    243  C4'   G A  12      17.765  25.022  37.387  1.00 19.22
+ATOM    244  O4'   G A  12      17.809  24.038  38.452  1.00 16.05
+ATOM    245  C3'   G A  12      17.467  24.180  36.155  1.00 20.56
+ATOM    246  O3'   G A  12      17.852  24.877  34.997  0.50 22.89
+ATOM    247  C2'   G A  12      18.317  22.952  36.409  1.00 19.21
+ATOM    248  O2'   G A  12      19.688  23.207  36.153  1.00 19.83
+ATOM    249  C1'   G A  12      18.173  22.771  37.908  1.00 17.08
+ATOM    250  N9    G A  12      17.135  21.817  38.295  1.00 15.80
+ATOM    251  C8    G A  12      15.842  22.078  38.652  1.00 14.27
+ATOM    252  N7    G A  12      15.169  20.997  38.947  1.00 14.48
+ATOM    253  C5    G A  12      16.080  19.962  38.760  1.00 14.19
+ATOM    254  C6    G A  12      15.944  18.561  38.919  1.00 14.86
+ATOM    255  O6    G A  12      14.951  17.909  39.264  1.00 15.16
+ATOM    256  N1    G A  12      17.130  17.908  38.613  1.00 16.51
+ATOM    257  C2    G A  12      18.301  18.494  38.214  1.00 16.10
+ATOM    258  N2    G A  12      19.326  17.660  37.973  1.00 18.52
+ATOM    259  N3    G A  12      18.446  19.797  38.062  1.00 15.54
+ATOM    260  C4    G A  12      17.303  20.458  38.357  1.00 15.25
+ATOM    261  P     U A  13      16.948  25.446  33.805  0.50 21.15
+ATOM    262  OP1   U A  13      17.103  26.927  33.726  0.50 35.13
+ATOM    263  OP2   U A  13      15.579  24.867  33.847  0.50 23.28
+ATOM    264  O5'   U A  13      17.663  24.829  32.517  0.50 19.96
+ATOM    265  C5'   U A  13      19.024  25.132  32.222  0.50 18.97
+ATOM    266  C4'   U A  13      19.695  23.954  31.564  0.50 16.72
+ATOM    267  O4'   U A  13      20.990  24.380  31.059  0.50 16.70
+ATOM    268  C3'   U A  13      20.002  22.757  32.453  0.50 15.69
+ATOM    269  O3'   U A  13      19.972  21.537  31.732  0.50 17.57
+ATOM    270  C2'   U A  13      21.399  23.080  32.955  0.50 16.32
+ATOM    271  O2'   U A  13      22.127  21.928  33.335  0.50 19.22
+ATOM    272  C1'   U A  13      22.016  23.597  31.663  0.50 14.54
+ATOM    273  N1    U A  13      23.193  24.465  31.795  0.50 14.53
+ATOM    274  C2    U A  13      24.413  23.979  31.384  0.50 14.08
+ATOM    275  O2    U A  13      24.574  22.855  30.944  0.50 12.55
+ATOM    276  N3    U A  13      25.463  24.856  31.510  0.50 15.94
+ATOM    277  C4    U A  13      25.407  26.151  31.991  0.50 19.42
+ATOM    278  O4    U A  13      26.435  26.820  32.055  0.50 22.89
+ATOM    279  C5    U A  13      24.094  26.609  32.382  0.50 21.01
+ATOM    280  C6    U A  13      23.068  25.757  32.268  0.50 19.16
+ATOM    281  P     C A  14      18.612  20.794  31.323  0.50 18.06
+ATOM    282  OP1   C A  14      18.914  19.660  30.400  0.50 32.24
+ATOM    283  OP2   C A  14      17.587  21.788  30.874  0.50 24.05
+ATOM    284  O5'   C A  14      18.021  20.192  32.677  0.50 20.51
+ATOM    285  C5'   C A  14      18.665  19.333  33.573  0.50 20.40
+ATOM    286  C4'   C A  14      17.822  18.216  34.154  1.00 16.88
+ATOM    287  O4'   C A  14      17.180  18.653  35.376  1.00 17.77
+ATOM    288  C3'   C A  14      16.690  17.671  33.301  1.00 16.03
+ATOM    289  O3'   C A  14      17.150  16.699  32.383  1.00 16.59
+ATOM    290  C2'   C A  14      15.766  17.071  34.343  1.00 15.92
+ATOM    291  O2'   C A  14      16.315  15.834  34.776  1.00 16.20
+ATOM    292  C1'   C A  14      15.916  18.017  35.511  1.00 16.03
+ATOM    293  N1    C A  14      14.905  19.091  35.595  1.00 15.81
+ATOM    294  C2    C A  14      13.644  18.729  36.075  1.00 13.62
+ATOM    295  O2    C A  14      13.451  17.529  36.328  1.00 15.30
+ATOM    296  N3    C A  14      12.697  19.684  36.211  1.00 14.53
+ATOM    297  C4    C A  14      12.989  20.949  35.915  1.00 16.09
+ATOM    298  N4    C A  14      12.032  21.867  36.052  1.00 19.22
+ATOM    299  C5    C A  14      14.266  21.342  35.437  1.00 18.89
+ATOM    300  C6    C A  14      15.196  20.390  35.310  1.00 17.20
+ATOM    301  P     C A  15      16.316  16.364  31.042  1.00 17.95
+ATOM    302  OP1   C A  15      17.074  15.324  30.292  1.00 21.87
+ATOM    303  OP2   C A  15      15.881  17.634  30.395  1.00 18.58
+ATOM    304  O5'   C A  15      14.974  15.657  31.564  1.00 15.46
+ATOM    305  C5'   C A  15      15.018  14.354  32.163  1.00 16.06
+ATOM    306  C4'   C A  15      13.620  13.925  32.532  1.00 15.32
+ATOM    307  O4'   C A  15      13.091  14.714  33.621  1.00 15.81
+ATOM    308  C3'   C A  15      12.584  14.119  31.431  1.00 17.13
+ATOM    309  O3'   C A  15      12.639  13.102  30.454  1.00 17.81
+ATOM    310  C2'   C A  15      11.297  14.078  32.228  1.00 16.20
+ATOM    311  O2'   C A  15      11.095  12.776  32.756  1.00 18.19
+ATOM    312  C1'   C A  15      11.685  14.940  33.408  1.00 14.64
+ATOM    313  N1    C A  15      11.483  16.396  33.274  1.00 14.53
+ATOM    314  C2    C A  15      10.222  16.894  33.628  1.00 14.07
+ATOM    315  O2    C A  15       9.332  16.093  33.944  1.00 15.04
+ATOM    316  N3    C A  15       9.989  18.222  33.587  1.00 13.50
+ATOM    317  C4    C A  15      10.978  19.057  33.257  1.00 13.34
+ATOM    318  N4    C A  15      10.703  20.361  33.201  1.00 14.53
+ATOM    319  C5    C A  15      12.269  18.593  32.877  1.00 13.31
+ATOM    320  C6    C A  15      12.474  17.273  32.936  1.00 14.28
+ATOM    321  P     G A  16      12.146  13.454  28.948  1.00 18.95
+ATOM    322  OP1   G A  16      12.311  12.205  28.146  1.00 25.70
+ATOM    323  OP2   G A  16      12.778  14.711  28.473  1.00 19.67
+ATOM    324  O5'   G A  16      10.596  13.758  29.120  1.00 16.79
+ATOM    325  C5'   G A  16       9.728  12.704  29.555  1.00 17.97
+ATOM    326  C4'   G A  16       8.344  13.230  29.806  1.00 16.51
+ATOM    327  O4'   G A  16       8.334  14.227  30.851  1.00 16.66
+ATOM    328  C3'   G A  16       7.696  13.964  28.629  1.00 15.70
+ATOM    329  O3'   G A  16       7.243  13.034  27.671  1.00 16.98
+ATOM    330  C2'   G A  16       6.585  14.716  29.311  1.00 15.26
+ATOM    331  O2'   G A  16       5.523  13.825  29.687  1.00 17.43
+ATOM    332  C1'   G A  16       7.281  15.156  30.593  1.00 13.77
+ATOM    333  N9    G A  16       7.893  16.482  30.524  1.00 13.66
+ATOM    334  C8    G A  16       9.197  16.809  30.290  1.00 14.17
+ATOM    335  N7    G A  16       9.419  18.102  30.302  1.00 13.06
+ATOM    336  C5    G A  16       8.174  18.657  30.560  1.00 11.40
+ATOM    337  C6    G A  16       7.757  20.004  30.685  1.00 12.49
+ATOM    338  O6    G A  16       8.439  21.033  30.599  1.00 12.65
+ATOM    339  N1    G A  16       6.393  20.103  30.942  1.00 12.48
+ATOM    340  C2    G A  16       5.527  19.049  31.062  1.00 13.76
+ATOM    341  N2    G A  16       4.242  19.363  31.314  1.00 13.93
+ATOM    342  N3    G A  16       5.906  17.794  30.946  1.00 13.49
+ATOM    343  C4    G A  16       7.220  17.671  30.702  1.00 13.42
+ATOM    344  P     C A  17       6.970  13.490  26.154  1.00 17.92
+ATOM    345  OP1   C A  17       6.604  12.276  25.364  1.00 22.15
+ATOM    346  OP2   C A  17       8.030  14.398  25.675  1.00 20.94
+ATOM    347  O5'   C A  17       5.659  14.375  26.375  1.00 16.80
+ATOM    348  C5'   C A  17       5.344  15.497  25.569  1.00 17.66
+ATOM    349  C4'   C A  17       4.421  16.403  26.349  1.00 16.30
+ATOM    350  O4'   C A  17       5.117  16.980  27.482  1.00 14.95
+ATOM    351  C3'   C A  17       3.900  17.607  25.575  1.00 13.43
+ATOM    352  O3'   C A  17       2.772  17.254  24.787  1.00 14.60
+ATOM    353  C2'   C A  17       3.581  18.592  26.673  1.00 14.04
+ATOM    354  O2'   C A  17       2.360  18.274  27.289  1.00 16.94
+ATOM    355  C1'   C A  17       4.685  18.318  27.683  1.00 14.33
+ATOM    356  N1    C A  17       5.857  19.203  27.545  1.00 13.72
+ATOM    357  C2    C A  17       5.672  20.546  27.901  1.00 13.02
+ATOM    358  O2    C A  17       4.552  20.913  28.272  1.00 13.90
+ATOM    359  N3    C A  17       6.722  21.384  27.809  1.00 12.69
+ATOM    360  C4    C A  17       7.914  20.945  27.421  1.00 13.07
+ATOM    361  N4    C A  17       8.899  21.846  27.366  1.00 14.10
+ATOM    362  C5    C A  17       8.135  19.583  27.082  1.00 13.40
+ATOM    363  C6    C A  17       7.087  18.758  27.161  1.00 15.16
+ATOM    364  P     G A  18       2.496  18.079  23.429  1.00 14.92
+ATOM    365  OP1   G A  18       1.399  17.362  22.719  1.00 17.61
+ATOM    366  OP2   G A  18       3.764  18.387  22.725  1.00 14.78
+ATOM    367  O5'   G A  18       1.941  19.479  23.934  1.00 13.39
+ATOM    368  C5'   G A  18       0.754  19.625  24.703  1.00 12.98
+ATOM    369  C4'   G A  18       0.326  21.065  24.721  1.00 12.16
+ATOM    370  O4'   G A  18       1.367  21.864  25.339  1.00 12.24
+ATOM    371  C3'   G A  18       0.124  21.716  23.363  1.00 11.87
+ATOM    372  O3'   G A  18      -0.837  22.739  23.419  1.00 11.95
+ATOM    373  C2'   G A  18       1.461  22.347  23.069  1.00 11.90
+ATOM    374  O2'   G A  18       1.399  23.357  22.087  1.00 14.51
+ATOM    375  C1'   G A  18       1.814  22.869  24.467  1.00 12.29
+ATOM    376  N9    G A  18       3.250  23.061  24.569  1.00 12.01
+ATOM    377  C8    G A  18       4.188  22.055  24.456  1.00 13.13
+ATOM    378  N7    G A  18       5.411  22.501  24.580  1.00 13.03
+ATOM    379  C5    G A  18       5.271  23.866  24.767  1.00 11.59
+ATOM    380  C6    G A  18       6.251  24.870  24.955  1.00 10.94
+ATOM    381  O6    G A  18       7.478  24.737  24.990  1.00 11.76
+ATOM    382  N1    G A  18       5.685  26.130  25.113  1.00 11.08
+ATOM    383  C2    G A  18       4.341  26.392  25.106  1.00 10.62
+ATOM    384  N2    G A  18       3.987  27.676  25.279  1.00 11.91
+ATOM    385  N3    G A  18       3.413  25.464  24.937  1.00 11.09
+ATOM    386  C4    G A  18       3.942  24.229  24.764  1.00 11.61
+ATOM    387  P     G A  19      -2.365  22.566  22.975  1.00 14.14
+ATOM    388  OP1   G A  19      -2.495  21.644  21.832  1.00 18.28
+ATOM    389  OP2   G A  19      -2.950  23.927  22.932  1.00 15.06
+ATOM    390  O5'   G A  19      -3.006  21.792  24.225  1.00 14.71
+ATOM    391  C5'   G A  19      -3.420  22.546  25.362  1.00 13.64
+ATOM    392  C4'   G A  19      -3.813  21.560  26.435  1.00 14.78
+ATOM    393  O4'   G A  19      -4.194  22.261  27.635  1.00 17.86
+ATOM    394  C3'   G A  19      -5.023  20.683  26.130  1.00 16.07
+ATOM    395  O3'   G A  19      -4.961  19.481  26.868  1.00 16.96
+ATOM    396  C2'   G A  19      -6.159  21.589  26.540  1.00 17.06
+ATOM    397  O2'   G A  19      -7.344  20.877  26.857  1.00 25.66
+ATOM    398  C1'   G A  19      -5.608  22.283  27.767  1.00 20.87
+ATOM    399  N9    G A  19      -5.950  23.696  27.931  1.00 21.01
+ATOM    400  C8    G A  19      -5.139  24.802  27.958  1.00 21.95
+ATOM    401  N7    G A  19      -5.798  25.921  28.145  1.00 25.35
+ATOM    402  C5    G A  19      -7.122  25.525  28.254  1.00 22.72
+ATOM    403  C6    G A  19      -8.310  26.269  28.472  1.00 25.02
+ATOM    404  O6    G A  19      -8.439  27.493  28.605  1.00 30.22
+ATOM    405  N1    G A  19      -9.441  25.447  28.523  1.00 23.65
+ATOM    406  C2    G A  19      -9.402  24.081  28.389  1.00 23.29
+ATOM    407  N2    G A  19     -10.554  23.421  28.459  1.00 26.22
+ATOM    408  N3    G A  19      -8.304  23.360  28.189  1.00 22.37
+ATOM    409  C4    G A  19      -7.226  24.162  28.138  1.00 23.46
+ATOM    410  P     A A  20      -4.058  18.223  26.440  1.00 19.01
+ATOM    411  OP1   A A  20      -4.059  18.053  24.965  1.00 24.30
+ATOM    412  OP2   A A  20      -4.435  17.055  27.299  1.00 22.89
+ATOM    413  O5'   A A  20      -2.563  18.631  26.831  1.00 15.28
+ATOM    414  C5'   A A  20      -2.243  18.826  28.212  1.00 16.29
+ATOM    415  C4'   A A  20      -0.867  19.445  28.266  1.00 13.94
+ATOM    416  O4'   A A  20      -0.934  20.793  27.772  1.00 14.68
+ATOM    417  C3'   A A  20      -0.268  19.574  29.661  1.00 14.05
+ATOM    418  O3'   A A  20       0.330  18.338  30.013  1.00 15.01
+ATOM    419  C2'   A A  20       0.693  20.729  29.488  1.00 13.46
+ATOM    420  O2'   A A  20       1.938  20.265  29.054  1.00 15.50
+ATOM    421  C1'   A A  20       0.055  21.589  28.397  1.00 13.44
+ATOM    422  N9    A A  20      -0.604  22.805  28.889  1.00 14.36
+ATOM    423  C8    A A  20      -1.753  22.947  29.622  1.00 15.50
+ATOM    424  N7    A A  20      -2.058  24.190  29.921  1.00 15.54
+ATOM    425  C5    A A  20      -1.022  24.924  29.350  1.00 14.18
+ATOM    426  C6    A A  20      -0.722  26.297  29.332  1.00 16.00
+ATOM    427  N6    A A  20      -1.488  27.238  29.877  1.00 19.07
+ATOM    428  N1    A A  20       0.399  26.693  28.689  1.00 14.86
+ATOM    429  C2    A A  20       1.154  25.747  28.130  1.00 15.17
+ATOM    430  N3    A A  20       1.005  24.435  28.079  1.00 14.97
+ATOM    431  C4    A A  20      -0.115  24.080  28.737  1.00 14.91
+ATOM    432  P     A A  21       0.570  17.851  31.514  1.00 15.65
+ATOM    433  OP1   A A  21      -0.183  18.700  32.468  1.00 16.85
+ATOM    434  OP2   A A  21       2.022  17.609  31.755  1.00 14.78
+ATOM    435  O5'   A A  21      -0.110  16.400  31.534  1.00 18.13
+ATOM    436  C5'   A A  21      -1.521  16.218  31.482  1.00 23.19
+ATOM    437  C4'   A A  21      -1.823  14.783  31.142  1.00 27.19
+ATOM    438  O4'   A A  21      -1.237  14.441  29.851  1.00 26.49
+ATOM    439  C3'   A A  21      -1.258  13.726  32.085  0.50 29.67
+ATOM    440  O3'   A A  21      -2.014  13.620  33.282  0.50 32.76
+ATOM    441  C2'   A A  21      -1.327  12.488  31.217  1.00 27.66
+ATOM    442  O2'   A A  21      -2.647  12.011  31.043  1.00 31.77
+ATOM    443  C1'   A A  21      -0.894  13.053  29.866  1.00 27.15
+ATOM    444  N9    A A  21       0.542  12.937  29.609  1.00 25.30
+ATOM    445  C8    A A  21       1.547  13.864  29.684  1.00 26.52
+ATOM    446  N7    A A  21       2.730  13.390  29.371  1.00 26.75
+ATOM    447  C5    A A  21       2.480  12.066  29.034  1.00 26.95
+ATOM    448  C6    A A  21       3.309  11.020  28.604  1.00 25.88
+ATOM    449  N6    A A  21       4.621  11.153  28.419  1.00 26.52
+ATOM    450  N1    A A  21       2.739   9.821  28.355  1.00 27.24
+ATOM    451  C2    A A  21       1.419   9.689  28.544  1.00 24.71
+ATOM    452  N3    A A  21       0.530  10.592  28.951  1.00 27.33
+ATOM    453  C4    A A  21       1.139  11.774  29.170  1.00 26.08
+ATOM    454  P     C A  22      -1.253  13.321  34.673  0.50 35.14
+ATOM    455  OP1   C A  22      -2.186  13.531  35.815  0.50 42.46
+ATOM    456  OP2   C A  22       0.058  14.024  34.691  0.50 37.97
+ATOM    457  O5'   C A  22      -0.961  11.754  34.563  0.50 32.70
+ATOM    458  C5'   C A  22      -1.813  10.946  33.743  0.50 35.32
+ATOM    459  C4'   C A  22      -1.253   9.552  33.639  0.50 36.53
+ATOM    460  O4'   C A  22      -0.569   9.381  32.370  0.50 34.54
+ATOM    461  C3'   C A  22      -0.213   9.190  34.698  0.50 35.80
+ATOM    462  O3'   C A  22      -0.811   8.758  35.914  0.50 36.36
+ATOM    463  C2'   C A  22       0.578   8.105  33.997  0.50 34.42
+ATOM    464  O2'   C A  22      -0.045   6.847  33.985  0.50 30.12
+ATOM    465  C1'   C A  22       0.640   8.664  32.585  0.50 33.07
+ATOM    466  N1    C A  22       1.757   9.598  32.374  0.50 30.57
+ATOM    467  C2    C A  22       2.918   9.132  31.753  0.50 31.05
+ATOM    468  O2    C A  22       2.970   7.946  31.395  0.50 32.24
+ATOM    469  N3    C A  22       3.950   9.983  31.563  0.50 30.88
+ATOM    470  C4    C A  22       3.855  11.252  31.966  0.50 29.17
+ATOM    471  N4    C A  22       4.900  12.055  31.750  0.50 38.13
+ATOM    472  C5    C A  22       2.683  11.754  32.601  0.50 30.93
+ATOM    473  C6    C A  22       1.669  10.900  32.787  0.50 30.26
+ATOM    474  P     A A  23       0.064   8.750  37.270  0.50 34.19
+ATOM    475  OP1   A A  23      -0.715   8.087  38.351  0.50 34.11
+ATOM    476  OP2   A A  23       0.618  10.104  37.530  0.50 38.47
+ATOM    477  O5'   A A  23       1.282   7.794  36.881  0.50 35.15
+ATOM    478  C5'   A A  23       2.553   7.918  37.509  0.50 34.34
+ATOM    479  C4'   A A  23       3.640   7.424  36.588  0.50 31.06
+ATOM    480  O4'   A A  23       3.709   8.250  35.396  0.50 27.94
+ATOM    481  C3'   A A  23       5.051   7.474  37.159  0.50 31.03
+ATOM    482  O3'   A A  23       5.350   6.350  37.979  0.50 33.47
+ATOM    483  C2'   A A  23       5.904   7.514  35.909  0.50 28.67
+ATOM    484  O2'   A A  23       5.992   6.218  35.335  0.50 33.85
+ATOM    485  C1'   A A  23       5.058   8.353  34.958  0.50 25.65
+ATOM    486  N9    A A  23       5.410   9.774  34.942  0.50 22.50
+ATOM    487  C8    A A  23       4.638  10.847  35.312  0.50 20.39
+ATOM    488  N7    A A  23       5.246  12.003  35.178  0.50 19.80
+ATOM    489  C5    A A  23       6.496  11.669  34.675  0.50 19.13
+ATOM    490  C6    A A  23       7.608  12.445  34.307  0.50 17.44
+ATOM    491  N6    A A  23       7.640  13.776  34.404  0.50 18.85
+ATOM    492  N1    A A  23       8.703  11.806  33.838  0.50 17.23
+ATOM    493  C2    A A  23       8.668  10.471  33.753  0.50 18.86
+ATOM    494  N3    A A  23       7.682   9.635  34.068  0.50 20.68
+ATOM    495  C4    A A  23       6.610  10.300  34.526  0.50 20.25
+ATOM    496  P     A A  24       6.186   6.576  39.341  0.50 34.53
+ATOM    497  OP1   A A  24       6.196   5.307  40.118  0.50 37.73
+ATOM    498  OP2   A A  24       5.708   7.807  40.032  0.50 33.17
+ATOM    499  O5'   A A  24       7.669   6.861  38.829  0.50 34.05
+ATOM    500  C5'   A A  24       8.462   5.844  38.223  0.50 35.85
+ATOM    501  C4'   A A  24       9.678   6.423  37.544  1.00 33.08
+ATOM    502  O4'   A A  24       9.283   7.418  36.570  1.00 27.17
+ATOM    503  C3'   A A  24      10.656   7.171  38.441  1.00 31.82
+ATOM    504  O3'   A A  24      11.605   6.307  39.065  1.00 38.63
+ATOM    505  C2'   A A  24      11.343   8.138  37.503  1.00 26.60
+ATOM    506  O2'   A A  24      12.369   7.526  36.765  1.00 28.91
+ATOM    507  C1'   A A  24      10.208   8.500  36.564  1.00 23.90
+ATOM    508  N9    A A  24       9.510   9.708  36.996  1.00 21.71
+ATOM    509  C8    A A  24       8.314   9.795  37.663  1.00 22.54
+ATOM    510  N7    A A  24       7.946  11.030  37.917  1.00 21.77
+ATOM    511  C5    A A  24       8.981  11.802  37.399  1.00 19.08
+ATOM    512  C6    A A  24       9.203  13.192  37.367  1.00 19.86
+ATOM    513  N6    A A  24       8.353  14.085  37.872  1.00 19.45
+ATOM    514  N1    A A  24      10.334  13.638  36.778  1.00 16.87
+ATOM    515  C2    A A  24      11.187  12.730  36.277  1.00 17.31
+ATOM    516  N3    A A  24      11.100  11.405  36.263  1.00 18.26
+ATOM    517  C4    A A  24       9.959  11.001  36.846  1.00 19.39
+ATOM    518  P     A A  25      11.713   6.432  40.670  1.00 44.28
+ATOM    519  OP1   A A  25      12.507   5.285  41.198  1.00 62.17
+ATOM    520  OP2   A A  25      10.343   6.657  41.217  1.00 60.67
+ATOM    521  O5'   A A  25      12.552   7.761  40.905  1.00 46.22
+ATOM    522  C5'   A A  25      13.936   7.667  41.267  1.00 37.19
+ATOM    523  C4'   A A  25      14.783   7.766  40.027  1.00 27.83
+ATOM    524  O4'   A A  25      14.064   8.423  38.959  1.00 23.96
+ATOM    525  C3'   A A  25      16.043   8.612  40.175  1.00 24.35
+ATOM    526  O3'   A A  25      17.080   7.850  40.765  1.00 25.54
+ATOM    527  C2'   A A  25      16.335   9.020  38.751  1.00 21.71
+ATOM    528  O2'   A A  25      16.919   7.979  38.005  1.00 24.31
+ATOM    529  C1'   A A  25      14.938   9.248  38.207  1.00 23.10
+ATOM    530  N9    A A  25      14.449  10.620  38.357  1.00 17.89
+ATOM    531  C8    A A  25      13.545  11.125  39.253  1.00 20.29
+ATOM    532  N7    A A  25      13.311  12.408  39.099  1.00 18.72
+ATOM    533  C5    A A  25      14.123  12.777  38.039  1.00 17.64
+ATOM    534  C6    A A  25      14.334  14.002  37.391  1.00 15.24
+ATOM    535  N6    A A  25      13.736  15.141  37.735  1.00 15.50
+ATOM    536  N1    A A  25      15.206  14.015  36.355  1.00 16.56
+ATOM    537  C2    A A  25      15.821  12.873  36.017  1.00 16.86
+ATOM    538  N3    A A  25      15.708  11.658  36.556  1.00 19.16
+ATOM    539  C4    A A  25      14.822  11.682  37.566  1.00 18.31
+ATOM    540  P     C A  26      18.087   8.568  41.787  1.00 28.04
+ATOM    541  OP1   C A  26      19.057   7.572  42.318  1.00 37.04
+ATOM    542  OP2   C A  26      17.305   9.375  42.774  1.00 33.90
+ATOM    543  O5'   C A  26      18.891   9.581  40.856  1.00 24.93
+ATOM    544  C5'   C A  26      19.766   9.126  39.824  1.00 24.59
+ATOM    545  C4'   C A  26      20.253  10.315  39.037  1.00 24.19
+ATOM    546  O4'   C A  26      19.143  10.969  38.376  1.00 24.37
+ATOM    547  C3'   C A  26      20.878  11.446  39.844  1.00 26.46
+ATOM    548  O3'   C A  26      22.226  11.184  40.195  1.00 29.57
+ATOM    549  C2'   C A  26      20.765  12.623  38.895  1.00 23.19
+ATOM    550  O2'   C A  26      21.721  12.513  37.861  1.00 26.21
+ATOM    551  C1'   C A  26      19.392  12.370  38.296  1.00 21.20
+ATOM    552  N1    C A  26      18.290  13.067  38.985  1.00 19.82
+ATOM    553  C2    C A  26      18.129  14.415  38.638  1.00 16.77
+ATOM    554  O2    C A  26      18.921  14.874  37.800  1.00 21.07
+ATOM    555  N3    C A  26      17.136  15.128  39.210  1.00 17.47
+ATOM    556  C4    C A  26      16.314  14.570  40.103  1.00 17.28
+ATOM    557  N4    C A  26      15.339  15.316  40.628  1.00 18.04
+ATOM    558  C5    C A  26      16.458  13.201  40.475  1.00 19.58
+ATOM    559  C6    C A  26      17.444  12.501  39.890  1.00 19.80
+ATOM    560  P     G A  27      22.767  11.663  41.633  1.00 28.36
+ATOM    561  OP1   G A  27      24.087  10.998  41.820  1.00 30.09
+ATOM    562  OP2   G A  27      21.743  11.523  42.695  1.00 29.91
+ATOM    563  O5'   G A  27      23.032  13.222  41.410  1.00 26.81
+ATOM    564  C5'   G A  27      24.010  13.599  40.434  1.00 28.05
+ATOM    565  C4'   G A  27      24.012  15.090  40.284  1.00 24.84
+ATOM    566  O4'   G A  27      22.750  15.536  39.722  1.00 24.64
+ATOM    567  C3'   G A  27      24.125  15.885  41.577  1.00 24.59
+ATOM    568  O3'   G A  27      25.475  15.955  42.011  1.00 26.07
+ATOM    569  C2'   G A  27      23.557  17.232  41.186  1.00 22.04
+ATOM    570  O2'   G A  27      24.497  17.945  40.366  1.00 25.09
+ATOM    571  C1'   G A  27      22.445  16.842  40.235  1.00 21.73
+ATOM    572  N9    G A  27      21.109  16.722  40.811  1.00 19.79
+ATOM    573  C8    G A  27      20.467  15.586  41.224  1.00 20.61
+ATOM    574  N7    G A  27      19.270  15.812  41.699  1.00 19.14
+ATOM    575  C5    G A  27      19.110  17.185  41.579  1.00 18.40
+ATOM    576  C6    G A  27      18.011  18.014  41.916  1.00 18.57
+ATOM    577  O6    G A  27      16.915  17.699  42.415  1.00 18.13
+ATOM    578  N1    G A  27      18.289  19.344  41.618  1.00 16.73
+ATOM    579  C2    G A  27      19.460  19.821  41.088  1.00 17.71
+ATOM    580  N2    G A  27      19.553  21.142  40.870  1.00 17.10
+ATOM    581  N3    G A  27      20.488  19.053  40.757  1.00 17.87
+ATOM    582  C4    G A  27      20.238  17.759  41.035  1.00 18.81
+ATOM    583  P     G A  28      25.769  16.411  43.536  1.00 25.05
+ATOM    584  OP1   G A  28      27.234  16.496  43.726  1.00 32.67
+ATOM    585  OP2   G A  28      24.956  15.575  44.460  1.00 26.98
+ATOM    586  O5'   G A  28      25.166  17.884  43.526  1.00 23.97
+ATOM    587  C5'   G A  28      24.748  18.538  44.713  1.00 20.79
+ATOM    588  C4'   G A  28      23.982  19.781  44.316  1.00 18.74
+ATOM    589  O4'   G A  28      22.833  19.439  43.493  1.00 18.14
+ATOM    590  C3'   G A  28      23.404  20.585  45.474  1.00 17.88
+ATOM    591  O3'   G A  28      24.366  21.427  46.090  1.00 19.57
+ATOM    592  C2'   G A  28      22.314  21.375  44.774  1.00 16.42
+ATOM    593  O2'   G A  28      22.907  22.380  43.948  1.00 18.79
+ATOM    594  C1'   G A  28      21.770  20.339  43.804  1.00 16.66
+ATOM    595  N9    G A  28      20.662  19.535  44.319  1.00 15.25
+ATOM    596  C8    G A  28      20.645  18.175  44.506  1.00 17.08
+ATOM    597  N7    G A  28      19.505  17.742  44.963  1.00 16.45
+ATOM    598  C5    G A  28      18.714  18.879  45.064  1.00 16.19
+ATOM    599  C6    G A  28      17.379  19.045  45.512  1.00 14.87
+ATOM    600  O6    G A  28      16.571  18.192  45.914  1.00 16.49
+ATOM    601  N1    G A  28      16.984  20.378  45.459  1.00 15.13
+ATOM    602  C2    G A  28      17.771  21.422  45.046  1.00 13.99
+ATOM    603  N2    G A  28      17.204  22.631  45.074  1.00 14.55
+ATOM    604  N3    G A  28      19.019  21.289  44.631  1.00 15.04
+ATOM    605  C4    G A  28      19.418  19.999  44.674  1.00 14.29
+END
