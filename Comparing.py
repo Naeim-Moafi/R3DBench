@@ -30,7 +30,7 @@ class Comparing:
         inputPath_clusters,
         outputPath,
         RNA=False,
-        permutation=True,
+        permutation=False,
         ss_request="all",
         failure_log_path=None,
     ):

@@ -22,7 +22,11 @@ def parse_args():
     parser.add_argument("--pdbDirectory", required=True, help="PDB folder containing native structures")
     parser.add_argument("--clusterDirectory", required=True, help="Folder containing predicted/clustered structures")
     parser.add_argument("--typeOfStructures", choices=["RNA", "DNA"], required=True, help="Structure type")
-    parser.add_argument("--per", choices=["Yes", "No"], required=True, help="Calculate RMSD/TM-score with permutation-aware mode")
+    parser.add_argument(
+        "--per",
+        action="store_true",
+        help="Enable permutation-aware mode (RMSD over all permutations + USalign chain-mapping TM-score). Off by default.",
+    )
     parser.add_argument("--outputPath", default="Results", help="Output directory; defaults to ./Results")
     parser.add_argument("--finalResults", default="finalResults.csv", help="Final CSV path; defaults to ./finalResults.csv")
     return parser.parse_args()
@@ -34,7 +38,7 @@ def checking_arguments():
     inputPath_clusters = Path(args.clusterDirectory)
     outputPath = Path(args.outputPath)
     RNA = args.typeOfStructures == "RNA"
-    permutation = args.per == "Yes"
+    permutation = args.per
 
     print(f"Input path for native structures: {inputPath_natives}")
     print(f"Input path for predicted structures: {inputPath_clusters}")
