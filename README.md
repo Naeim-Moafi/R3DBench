@@ -175,12 +175,6 @@ Open a terminal and move into the folder containing the pipeline:
 cd /path/to/benchmarking_pipeline
 ```
 
-Example:
-
-```bash
-cd /media/snmoafinejad/Naeim_14TB/biomolecule_prediction/BenchmarikingPipeLine/benchmarking_pipeline
-```
-
 ### Step 2: Install Python packages
 
 The pipeline uses Python 3. Recommended Python packages:
